@@ -6,7 +6,7 @@ title: Privacy Policy – Alles Privatflug – Flugfunk
 
 [Terms of Use](terms.md) · [Impressum / Legal Notice](impressum.md) · [Deutsch](datenschutz.md)
 
-Last updated: November 25, 2026
+Last updated: December 1, 2026
 
 This privacy policy applies to the Android app **Alles Privatflug – Flugfunk**
 (package ID: `rp.allesprivatflug.flugfunk`).
@@ -18,7 +18,7 @@ Ittlinger Hauptstraße 17
 94315 Straubing  
 Germany
 
-Email: FsNaviVfr@gmail.com
+Email: info@alles-privatflug.de
 
 ## 2. Summary
 
@@ -117,4 +117,4 @@ link in the app's store listing.
 
 ## 10. Contact
 
-For privacy-related questions please contact: FsNaviVfr@gmail.com
+For privacy-related questions please contact: info@alles-privatflug.de

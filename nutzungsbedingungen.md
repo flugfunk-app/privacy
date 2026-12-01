@@ -6,7 +6,7 @@ title: Nutzungsbedingungen – Alles Privatflug – Flugfunk
 
 [Terms of Use](terms.md) · [Datenschutzerklärung](datenschutz.md) · [Impressum](impressum.md)
 
-Stand: 25. November 2026
+Stand: 1. Dezember 2026
 
 Diese Nutzungsbedingungen gelten für die Android-App **Alles Privatflug – Flugfunk**
 (Paketname: `rp.allesprivatflug.flugfunk`), angeboten von:
@@ -16,7 +16,7 @@ Ittlinger Hauptstraße 17
 94315 Straubing  
 Deutschland
 
-E-Mail: FsNaviVfr@gmail.com
+E-Mail: info@alles-privatflug.de
 
 ## 1. Geltungsbereich
 
@@ -108,4 +108,4 @@ Verbraucherschutzvorschriften des Staates, in dem du lebst, bleiben unberührt.
 
 ## 9. Kontakt
 
-Bei Fragen zu diesen Bedingungen: FsNaviVfr@gmail.com
+Bei Fragen zu diesen Bedingungen: info@alles-privatflug.de

@@ -18,7 +18,7 @@ Deutschland
 
 ## Kontakt
 
-E-Mail: FsNaviVfr@gmail.com
+E-Mail: info@alles-privatflug.de
 
 Anfragen werden über die angegebene E-Mail-Adresse beantwortet. Eine
 schnelle elektronische Kontaktaufnahme und unmittelbare Kommunikation
@@ -54,7 +54,7 @@ Germany
 
 **Contact**
 
-Email: FsNaviVfr@gmail.com
+Email: info@alles-privatflug.de
 
 **VAT identification number**
 

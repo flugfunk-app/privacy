@@ -6,7 +6,7 @@ title: Terms of Use – Alles Privatflug – Flugfunk
 
 [Privacy Policy](index.md) · [Impressum / Legal Notice](impressum.md) · [Deutsch](nutzungsbedingungen.md)
 
-Last updated: November 25, 2026
+Last updated: December 1, 2026
 
 These Terms of Use apply to the Android app **Alles Privatflug – Flugfunk**
 (package ID: `rp.allesprivatflug.flugfunk`), provided by:
@@ -16,7 +16,7 @@ Ittlinger Hauptstraße 17
 94315 Straubing  
 Germany
 
-Email: FsNaviVfr@gmail.com
+Email: info@alles-privatflug.de
 
 ## 1. Scope
 
@@ -109,4 +109,4 @@ provisions of your country of residence remain unaffected.
 
 ## 9. Contact
 
-For questions about these Terms: FsNaviVfr@gmail.com
+For questions about these Terms: info@alles-privatflug.de

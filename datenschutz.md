@@ -6,7 +6,7 @@ title: Datenschutzerklärung – Alles Privatflug – Flugfunk
 
 [Privacy Policy](index.md) · [Nutzungsbedingungen](nutzungsbedingungen.md) · [Impressum](impressum.md)
 
-Stand: 25. November 2026
+Stand: 1. Dezember 2026
 
 Diese Datenschutzerklärung gilt für die Android-App **Alles Privatflug – Flugfunk**
 (Paketname: `rp.allesprivatflug.flugfunk`).
@@ -18,7 +18,7 @@ Ittlinger Hauptstraße 17
 94315 Straubing  
 Deutschland
 
-E-Mail: FsNaviVfr@gmail.com
+E-Mail: info@alles-privatflug.de
 
 ## 2. Kurzfassung
 
@@ -123,4 +123,4 @@ im Store-Eintrag der App erreichbar.
 
 ## 10. Kontakt
 
-Bei Fragen zum Datenschutz: FsNaviVfr@gmail.com
+Bei Fragen zum Datenschutz: info@alles-privatflug.de

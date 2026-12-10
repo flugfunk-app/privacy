@@ -63,14 +63,17 @@ The app does not ask you for any permission and declares none in its manifest.
 In particular it has no internet permission and opens no network connection. It
 does not access your contacts, location, camera, microphone, photos or files.
 
-Under "Info" there are the buttons "Go to website", "Source:
+Under "Info" there are the buttons "Go to website", "Support the
+project", "Source:
 Bundesnetzagentur", "Legal notice" and "Privacy policy". Only when you tap one
 of them does Android open the website alles-privatflug.de, the page of the
 Bundesnetzagentur (bundesnetzagentur.de) or the app's legal texts
 (flugfunk-app.github.io, hosted by GitHub) in your browser. The app passes no
 data along, including your learning progress. From then on the privacy policy
 of the respective website applies; when you open the legal texts, GitHub may
-process your IP address for technical reasons.
+process your IP address for technical reasons. "Support the project" opens a page on
+alles-privatflug.de; only a link there leads on to PayPal. Contributions are
+voluntary and unlock nothing in the app.
 
 This app is unofficial: it is not affiliated with any public authority and does
 not represent one, including the Bundesnetzagentur. The question catalogue

@@ -6,7 +6,7 @@ title: Privacy Policy – Alles Privatflug – Flugfunk
 
 [Terms of Use](terms.md) · [Impressum / Legal Notice](impressum.md) · [Deutsch](datenschutz.md)
 
-Last updated: December 1, 2026
+Last updated: December 10, 2026
 
 This privacy policy applies to the Android app **Alles Privatflug – Flugfunk**
 (package ID: `rp.allesprivatflug.flugfunk`).

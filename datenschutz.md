@@ -6,7 +6,7 @@ title: Datenschutzerklärung – Alles Privatflug – Flugfunk
 
 [Privacy Policy](index.md) · [Nutzungsbedingungen](nutzungsbedingungen.md) · [Impressum](impressum.md)
 
-Stand: 1. Dezember 2026
+Stand: 10. Dezember 2026
 
 Diese Datenschutzerklärung gilt für die Android-App **Alles Privatflug – Flugfunk**
 (Paketname: `rp.allesprivatflug.flugfunk`).
